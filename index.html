@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf1ef"><title>A Little Christmas Letter for Kak Vanna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fffaf7;--cream:#fbf1ef;--blush:#f2dedd;--rose:#c88789;--deep:#713d46;--ink:#59464a;--muted:#967b7e;--line:#ead1cf;--gold:#c8a36b;--shadow:0 18px 55px #713d461a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.8 "DM Sans",sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#c88789 .55px,transparent .55px);background-size:18px 18px;z-index:-1}
+.topline{height:5px;background:linear-gradient(90deg,#d7a4a3,#f6e5df,#c88789)}
+.hero{min-height:94vh;display:grid;place-items:center;padding:40px 18px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #c8878940;border-radius:50%;pointer-events:none}.hero:before{left:-190px;top:10%}.hero:after{right:-190px;bottom:4%}
+.hero-inner{width:min(760px,100%);text-align:center;padding:55px 30px 50px;background:#fffaf7d9;border:1px solid var(--line);box-shadow:var(--shadow);position:relative}
+.eyebrow,.section-no{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:600}
+h1,h2,h3{font-family:"Playfair Display",serif;color:var(--deep);font-weight:500}h1{font-size:clamp(3rem,8vw,6rem);line-height:1.03;margin:25px 0 8px}h1 em{font-weight:500}
+.script{font:clamp(2.4rem,6vw,4rem)/1.1 Sacramento,cursive;color:var(--rose)}
+.ornament{color:var(--gold);letter-spacing:.7em;margin:18px 0}.hero-copy{max-width:470px;margin:25px auto 30px;color:var(--muted)}
+.scroll-link{display:inline-flex;gap:10px;text-decoration:none;border:1px solid var(--rose);color:var(--deep);padding:11px 22px;border-radius:999px;font-size:.83rem;transition:.2s}.scroll-link:hover{background:var(--blush);transform:translateY(-2px)}
+.side-note{position:absolute;right:18px;bottom:12px;font:italic .85rem "Playfair Display",serif;color:#bd9697}
+main{width:min(850px,calc(100% - 34px));margin:auto;padding:15px 0 70px}.letter-section{padding:70px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(2rem,5vw,3.1rem);line-height:1.2;margin:12px 0 24px}p{margin:0 0 17px}.lead{font:1.28rem/1.65 "Playfair Display",serif;color:var(--deep)}
+.verse-card{margin:30px 0;padding:35px clamp(20px,5vw,55px);background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);text-align:center}.verse-card:before{content:"✧";display:block;color:var(--gold);font-size:1.5rem;margin-bottom:14px}
+.verse{font:italic clamp(1.2rem,3vw,1.65rem)/1.65 "Playfair Display",serif;color:var(--deep)}.reference{font-size:.7rem;letter-spacing:.2em;color:var(--rose);font-weight:600;margin-top:18px}
+.soft-callout{border-left:2px solid var(--rose);padding:6px 0 6px 22px;margin:26px 0;color:var(--deep);font:italic 1.25rem/1.6 "Playfair Display",serif}
+.scrapbook{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0}.memory{background:var(--paper);border:1px solid var(--line);padding:22px;min-height:165px;box-shadow:0 8px 25px #713d4610;transform:rotate(var(--tilt,0deg));transition:.25s}.memory:hover{transform:rotate(0) translateY(-4px);box-shadow:var(--shadow)}
+.memory:nth-child(2){--tilt:1deg}.memory:nth-child(3){--tilt:-1deg}.memory:nth-child(4){--tilt:.7deg}.stamp{font-size:1.35rem;color:var(--rose)}.memory h3{font-size:1.3rem;margin:5px 0}.memory p{font-size:.9rem;color:var(--muted);margin:0}
+.closing{text-align:center;padding:75px 0 30px}.closing h2{font-size:clamp(2.5rem,6vw,4rem)}.signature{font:2.6rem Sacramento,cursive;color:var(--rose);margin:18px 0 4px}
+footer{text-align:center;padding:24px 12px 38px;color:#ad9293;font-size:.68rem;letter-spacing:.1em}.backtop{display:inline-block;margin-top:22px;text-decoration:none;color:var(--rose);font-size:.82rem;border-bottom:1px solid var(--line)}
+.fade{opacity:0;transform:translateY(18px);transition:opacity .75s,transform .75s}.fade.visible{opacity:1;transform:none}
+.snow{position:fixed;top:-12px;color:#fff;opacity:.75;pointer-events:none;z-index:5;text-shadow:0 0 5px #d7b5b5;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) translateX(35px);opacity:.1}}
+@media(max-width:600px){.hero-inner{padding:42px 18px}.scrapbook{grid-template-columns:1fr}.letter-section{padding:52px 0}.memory{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none}*{animation:none!important;transition:none!important}}
+</style></head>
+<body><div class="topline"></div>
+<header class="hero" id="top"><div class="hero-inner fade visible">
+<div class="eyebrow">A little Christmas letter · 2026</div><div class="ornament">✧ ❧ ✧</div>
+<h1>Merry<br><em>Christmas,</em></h1><div class="script">Kak Vanna!</div>
+<p class="hero-copy">A little letter, a little story, and a whole lot of love. For you, before this year turns the page.</p>
+<a class="scroll-link" href="#letter">Open your letter <span>♡</span></a><div class="side-note">with warmth, always</div>
+</div></header>
+<main id="letter">
+<section class="letter-section fade"><div class="section-no">01 · A small pause</div><h2>I want you to read this<br>for a little while.</h2>
+<p class="lead">Maybe with a warm drink beside you, a quiet moment to yourself, and no rush to get to the last page.</p>
+<p>Have a wonderful, joyful, and holy Christmas, Kak Vanna. I hope this little corner feels like a pause in the middle of a busy season — a reminder that you are loved, appreciated, and never alone.</p></section>
+<section class="letter-section fade"><div class="section-no">02 · A promise to hold on to</div><h2>You're not alone, Kak Vanna.</h2>
+<div class="verse-card"><div class="verse">“So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.”</div><div class="reference">ISAIAH 41:10</div></div>
+<p>I hope you have a beautiful Christmas surrounded by warmth, peace, and the people you love. May your heart always find reasons to be happy, even in the simplest moments.</p>
+<p>May life continue to be kind to you, and may the coming year bring good things, new hopes, and everything you've been wishing for. I pray God gives you strength — to create happiness for yourself, to create something beautiful, and to keep creating beautiful dances with that unmistakable <em>“Ivanna touch”</em> you bring to everything you love and stand for.</p>
+<div class="soft-callout">May God keep renewing your strength, your spirit, and the goodness you share with the world.</div>
+<p>I'm sure you've been doing your best and living your life beautifully, even in ways not everyone gets to see. Thank you for reminding me just how great God is. I hope you know that God is proud of you. He loves you. And I hope you're proud of yourself, too.</p></section>
+<section class="letter-section fade"><div class="section-no">03 · A few things I hope you remember</div><h2>Goodness follows you, too.</h2>
+<p>Kak Vanna, I hope you never forget how much goodness you bring into the lives of people around you. May life be gentle with you, and may your dreams find their way to you.</p>
+<p>You are loved, appreciated, and surrounded by people who genuinely care about you. You deserve all the beautiful things life has to offer — and I hope you let yourself receive that goodness, too.</p></section>
+<section class="letter-section fade"><div class="section-no">04 · Our little scrapbook</div><h2>Some little things<br>that meant a lot.</h2>
+<p class="lead">Friendship is sometimes found in the smallest details. The things that might look ordinary from the outside, but stay with you.</p>
+<div class="scrapbook">
+<article class="memory"><div class="stamp">♡</div><h3>The check-ins</h3><p>For every time you checked in, made time for me, and reminded me someone was thinking of me.</p></article>
+<article class="memory"><div class="stamp">✿</div><h3>The little details</h3><p>For noticing the small things that mattered, and making ordinary days feel a little warmer.</p></article>
+<article class="memory"><div class="stamp">☕</div><h3>The gifts & food</h3><p>For the gifts, the food, and every thoughtful gesture. I appreciate them more than I can say.</p></article>
+<article class="memory"><div class="stamp">✧</div><h3>The prayers</h3><p>For every prayer and every quiet kindness. They meant more to me than you might know.</p></article></div>
+<p>Before this year ends, thank you for being such a warm friend, for every time you made it for me, and for all the ways you showed care. I truly appreciate you — especially our friendship.</p>
+<p>I'm grateful to have had you in my year and to have gotten closer to you. I hope this is just the beginning of many more years of friendship, shared memories, laughter, random stories, and little moments together.</p></section>
+<section class="letter-section fade"><div class="section-no">05 · Something honest</div><h2>I miss our little updates.</h2>
+<p>Idk, I guess I just kinda miss hearing about your day — the little updates, the random stories, and everything in between. Even the simplest things you feel like sharing.</p>
+<p>Jujur banget, sometimes I feel like you've been a little distant, like things have been a little different between us lately. I don't know if life has just been keeping us busy or if things naturally change sometimes, but I hope you know that I value this friendship so much.</p>
+<div class="soft-callout">I hope we don't become strangers to each other just because life gets a little busier.</div>
+<p>I miss our simple little updates like before. Sometimes I worry that I'm being a burden, and I hate feeling that way. I don't want you to feel pressured by this message — I just wanted to be honest, because I truly value the people I call my friends, and you are one of them.</p></section>
+<section class="letter-section fade"><div class="section-no">06 · Before the year turns</div><h2>But look at you, Kak Vanna.</h2>
+<p class="lead">You made it. You really, truly made it. Yeayy! 🥹🤍</p>
+<p>Before this year comes to an end, take a deep breath and look back at everything you've been through. What a long journey it has been. So many things happened — unexpected turns, beautiful moments, difficult days, and probably things you never thought you'd have to go through.</p>
+<p>I honestly don't know what words could fully describe how proud I am of you. Before rushing into another year, take a little moment to appreciate yourself. Appreciate every little step you've taken, every challenge you've overcome, every decision you've made, and even the days when simply getting through was already an achievement.</p>
+<p>You don't always have to do something extraordinary to be proud of yourself. Sometimes, making it through another difficult day is more than enough.</p>
+<div class="soft-callout">I hope you give yourself credit for all the things you've accomplished, including the ones nobody else noticed.</div>
+<p>As you step into another year, I hope you carry less pressure, more peace, a little more kindness toward yourself, and a heart full of hope. May God guide your steps, protect your heart, renew your strength, and surprise you with beautiful things you never even knew to pray for.</p></section>
+<section class="letter-section fade"><div class="section-no">07 · Whenever you need</div><h2>I'll always be all ears.</h2>
+<p>Whatever happens, Kak Vanna, remember that I'm here. Whether you need someone to listen to you vent, someone to share your happiest moments with, someone to sit with you through the hardest days, or simply someone to tell how your day went — I'm all ears, every time you need.</p>
+<p>You don't always have to have something important to say. You don't have to be okay all the time, either. You can show up with happy stories, messy thoughts, random little updates, or even just a “today was a lot.”</p>
+<p class="lead">No pressure. No perfect words. Just know that I'm here, and I'll always be happy to listen.</p></section>
+<section class="closing fade"><div class="ornament">✧ ❧ ✧</div><div class="section-no">With love, always</div>
+<h2>Merry Christmas<br>& Happy New Year,</h2><div class="script">Kak Vanna sayang ♡</div>
+<p style="max-width:560px;margin:25px auto">Wishing you nothing but happiness, good health, and beautiful things ahead. May God bless you every day, Kak Vanna.</p>
+<div class="soft-callout" style="max-width:580px;margin:30px auto;text-align:left">And one more thing… I still want to accompany you to church! ♡</div>
+<p>Thank you for being part of my year. Here's to more little stories, more laughter, and many more chapters of friendship.</p>
+<div class="signature">With a warm Christmas hug,</div><div style="font-family:'Playfair Display',serif;color:var(--deep)">Chonik ♡</div>
+<a class="backtop" href="#top">Back to the beginning ↑</a></section></main>
+<footer>MADE WITH LOVE · A LITTLE CHRISTMAS LETTER FOR KAK VANNA · 2026</footer>
+<script>
+const sections=document.querySelectorAll('.fade:not(.hero-inner)');
+if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});sections.forEach(s=>io.observe(s))}
+else sections.forEach(s=>s.classList.add('visible'));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{const f=document.createElement('span');f.className='snow';f.textContent=Math.random()>.5?'✧':'❄';f.style.left=Math.random()*100+'vw';f.style.fontSize=8+Math.random()*9+'px';f.style.animationDuration=8+Math.random()*8+'s';document.body.appendChild(f);setTimeout(()=>f.remove(),17000)},850)}
+</script></body></html>
